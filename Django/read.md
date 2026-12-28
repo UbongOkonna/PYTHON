@@ -2,7 +2,7 @@
 python -m venv venv
 
 # Activate virtual environment
-venv\script\activate
+.\venv\Scripts\Activate.ps1
 
 # Install Django
 pip install django
